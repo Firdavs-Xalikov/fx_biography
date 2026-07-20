@@ -1,5 +1,7 @@
 'use client';
 
+// Trigger Vercel rebuild to apply Next.js framework settings
+
 import React, { useEffect, useState } from 'react';
 import { useStory } from '@/context/StoryContext';
 import { useLanguage } from '@/context/LanguageContext';
